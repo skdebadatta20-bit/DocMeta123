@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""
+Quick setup to deploy DocMetaAI publicly so anyone can access it.
+This script will guide you through the process.
+"""
+
+print("""
+╔════════════════════════════════════════════════════════════════╗
+║           DocMetaAI - Public Deployment Guide                  ║
+╚════════════════════════════════════════════════════════════════╝
+
+Your app is ready to be shared publicly! 
+
+Choose ONE option:
+
+OPTION 1: Streamlit Cloud (RECOMMENDED - 2 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open https://github.com/new
+2. Create a new repository (any name)
+3. Upload this folder to that repository
+4. Go to https://share.streamlit.io/
+5. Click "New app" and select your repository
+6. Choose "app.py" as main file
+7. Click Deploy
+8. You'll get a public URL in 1-2 minutes!
+
+OPTION 2: Quick temporary link (RIGHT NOW - 5 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Run this command in terminal:
+  python public_link.py
+
+It will give you a temporary public link that works for 24 hours.
+
+OPTION 3: Send me the GitHub link
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Tell me your GitHub repo link and I'll set it up for you.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Which option do you want?
+""")
